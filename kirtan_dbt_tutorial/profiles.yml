@@ -1,0 +1,19 @@
+kirtan_dbt_tutorial:
+  outputs:
+    dev:
+      catalog: dbt_tutorial_dev
+      host: dbc-dc236ae1-7b0f.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/aa426dde98d2141e
+      schema: default
+      threads: 1
+      token: "{{ env_var('DBT_DATABRICKS_TOKEN') }}"
+      type: databricks
+    prod:
+      catalog: dbt_tutorial_prod
+      host: dbc-dc236ae1-7b0f.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/aa426dde98d2141e
+      schema: default
+      threads: 1
+      token: "{{ env_var('DBT_DATABRICKS_TOKEN') }}"
+      type: databricks
+  target: dev
